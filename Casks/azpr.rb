@@ -5,28 +5,28 @@ cask "azpr" do
   on_macos do
     on_intel do
       sha256 "8efc5b463ac89821c4d9770dcb90e0189ba9406ab5497029db198e1af68dbf69"
-      url "https://github.com/zunhdev/azure-pr-viewer/releases/download/v#{version}/azure-pr-viewer_#{version}_darwin_amd64.tar.gz"
+      url "https://github.com/zunh-dr/azure-pr-viewer/releases/download/v#{version}/azure-pr-viewer_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
       sha256 "662138f0d8752625bc800d98545b6684fc613c4b92d60de853edfd36ac86bb2f"
-      url "https://github.com/zunhdev/azure-pr-viewer/releases/download/v#{version}/azure-pr-viewer_#{version}_darwin_arm64.tar.gz"
+      url "https://github.com/zunh-dr/azure-pr-viewer/releases/download/v#{version}/azure-pr-viewer_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
       sha256 "f227273eaba16f7662b8d9003105b991d4d96fda25f64cb5af7ce257ba5fe5c5"
-      url "https://github.com/zunhdev/azure-pr-viewer/releases/download/v#{version}/azure-pr-viewer_#{version}_linux_amd64.tar.gz"
+      url "https://github.com/zunh-dr/azure-pr-viewer/releases/download/v#{version}/azure-pr-viewer_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
       sha256 "8dabcebdffbe2a6c8a6fea4af995f9ea2dd337df8f1e886ff6ac0367b0645003"
-      url "https://github.com/zunhdev/azure-pr-viewer/releases/download/v#{version}/azure-pr-viewer_#{version}_linux_arm64.tar.gz"
+      url "https://github.com/zunh-dr/azure-pr-viewer/releases/download/v#{version}/azure-pr-viewer_#{version}_linux_arm64.tar.gz"
     end
   end
 
   name "azpr"
   desc "A fast terminal dashboard for your Azure DevOps pull requests."
-  homepage "https://github.com/zunhdev/azure-pr-viewer"
+  homepage "https://github.com/zunh-dr/azure-pr-viewer"
 
   livecheck do
     skip "Auto-generated on release."
